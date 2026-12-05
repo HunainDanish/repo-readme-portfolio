@@ -1,5 +1,7 @@
 # README & portfolio generator
 
+![cover](assets/cover.png)
+
 Read any code repository and write a README that gets stars and makes it easy to run - accurate install/run commands taken from the real files, features, architecture diagram, screenshots plan and badges - plus a portfolio case study and LinkedIn/X launch post for it. Use when the user asks for a README, wants to document or show off a project, polish a GitHub profile, or turn a repo into a portfolio piece.
 
 An agent skill in the open **SKILL.md** format. It works with Claude Code, Codex CLI, Cursor, Gemini CLI, VS Code Copilot and other agents that load skills.
